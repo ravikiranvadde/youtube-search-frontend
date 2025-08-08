@@ -1,0 +1,10 @@
+/* src/VideoItem.css */
+.video-item {
+    margin-bottom: 30px;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+  }
+  .video-item iframe {
+    border-radius: 8px;
+  }
+  
